@@ -1,4 +1,5 @@
 import express from "express"
+import cookieParser from "cookie-parser";
 import { PORT } from "./config/envConfig.js";
 import { connectDatabase } from "./config/dbConfig.js";
 import apiRouter from "./routes/apiRoutes.js";
@@ -9,6 +10,7 @@ async function setupAndStartServer() {
     await connectDatabase();
     console.log("[Server]: Database connected successfully");
 
+    app.use(cookieParser());
     app.use(express.json());
     app.use(express.urlencoded( { extended: true } ));
 
