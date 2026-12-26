@@ -1,0 +1,6 @@
+coverage/
+dist/
+generated/
+node_modules/
+prisma/migrations/
+public/
