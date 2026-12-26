@@ -1,8 +1,0 @@
-{
-  "dependencies": {
-    "connect-redis": "^11.0.0",
-    "express-session": "^1.19.0",
-    "http-status-codes": "^2.3.0",
-    "ioredis": "^6.2.0"
-  }
-}
