@@ -1,5 +1,7 @@
 # Dependencies
 node_modules/
+# compiled
+public/
 # Environment variables
 .env
 .env.*
